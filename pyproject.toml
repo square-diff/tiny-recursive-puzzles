@@ -1,0 +1,19 @@
+[project]
+name = "tiny-recursive-puzzles"
+version = "0.1.0"
+description = "Tiny recursive models (TRM vs STRM) on 6x6 Sudoku and chess mates, trained locally on Apple Silicon"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy",
+    "python-chess",
+    "torch",
+]
+
+[dependency-groups]
+dev = ["pytest", "ruff"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
